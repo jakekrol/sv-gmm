@@ -6,6 +6,8 @@
 
 ./combine_vcf.sh
 
+./get_samples.sh
+
 ./truvari_merge.sh
 
 ./get_merged_svs.py
